@@ -1,0 +1,107 @@
+Planejamento (Planner) - Sistema de Loja de Materiais de Construção
+Este documento detalha as etapas e o cronograma para o desenvolvimento do mini-sistema de gerenciamento de loja de materiais de construção em Python. O objetivo é garantir que todos os requisitos da atividade sejam cumpridos de forma organizada.
+
+Etapas de Desenvolvimento
+Análise de Requisitos:
+
+Objetivo: Compreender todas as funcionalidades e validações exigidas pela atividade.
+
+Tarefas: Ler e interpretar os requisitos de cadastro, listagem, venda, validações (estoque, desconto, tipos de dados), atualização de estoque e relatório.
+
+Produto Final: Uma compreensão clara do escopo do projeto.
+
+Planejamento da Solução:
+
+Objetivo: Definir a estrutura do código e as estratégias para a implementação.
+
+Tarefas:
+
+Esboçar a estrutura de dados: uma lista de dicionários para armazenar os materiais, onde cada dicionário representa um item com chaves como nome, fabricante, preço e quantidade.
+
+Planejar as funções principais do programa (cadastrar_material, listar_materiais, realizar_venda e menu).
+
+Definir a lógica de validação de dados e de estoque.
+
+Produto Final: O planner.txt ou documento similar, que guiará a codificação.
+
+Codificação do Sistema:
+
+Objetivo: Escrever o código-fonte em Python.
+
+Tarefas:
+
+Implementar a função de cadastro, incluindo a validação de tipos de dados com isinstance().
+
+Codificar a função de listagem, formatando o preço para duas casas decimais.
+
+Desenvolver a função de venda, com a validação de estoque, o cálculo do desconto para valores acima de R$ 500,00 e a atualização do estoque com o operador -=.
+
+Criar a função menu principal para navegação.
+
+Produto Final: O arquivo construcao.py totalmente funcional.
+
+Testes e Verificação:
+
+Objetivo: Assegurar que o sistema funciona como esperado e não apresenta erros.
+
+Tarefas:
+
+Testar o cadastro com entradas válidas e inválidas para verificar o tratamento de erros.
+
+Simular uma venda com quantidade maior que o estoque para testar a validação.
+
+Realizar uma venda acima e abaixo de R$ 500,00 para confirmar o cálculo do desconto.
+
+Verificar se o relatório e a atualização do estoque são exibidos corretamente.
+
+Produto Final: Código testado e sem falhas.
+
+Entrega e Documentação:
+
+Objetivo: Preparar e enviar o projeto final.
+
+Tarefas:
+
+Criar um repositório no GitHub.
+
+Fazer o upload do arquivo construcao.py.
+
+Escrever o arquivo README.md detalhado, incluindo uma descrição do sistema, instruções de uso e exemplos de execução (prints ou texto).
+
+Organizar a estrutura de pastas no repositório.
+
+Produto Final: Repositório do GitHub completo, pronto para o envio.
+
+Checklist das Tarefas Concluídas
+[ ] Análise de Requisitos completa.
+
+[ ] Estrutura de dados definida.
+
+[ ] Código da função cadastrar_material implementado.
+
+[ ] Código da função listar_materiais implementado e formatado.
+
+[ ] Código da função realizar_venda implementado com todas as validações e relatório.
+
+[ ] Lógica de desconto e atualização de estoque funcionando.
+
+[ ] Validação de tipos de dados (isinstance()) aplicada.
+
+[ ] Menu de opções funcionando corretamente.
+
+[ ] Testes manuais realizados.
+
+[ ] Repositório no GitHub criado e configurado.
+
+[ ] Código-fonte enviado para o GitHub.
+
+[ ] Arquivo README.md criado e detalhado.
+
+Previsão de Execução e Prazos
+Dia 1: Análise e Planejamento.
+
+Dia 2-3: Codificação (implementação das funções e lógicas).
+
+Dia 4: Testes e correção de bugs.
+
+Dia 5: Preparação da entrega (GitHub, README.md, etc.).
